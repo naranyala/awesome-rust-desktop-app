@@ -347,6 +347,7 @@ Publicly documented desktop/client applications shipping to end users.
 | [Pop!_OS COSMIC](https://system76.com/cosmic) | Desktop environment | libcosmic (iced fork) | System76 |
 | [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) (components) | 3D printing slicer | Rust in C++ app | Prusa Research |
 | [Alva](https://alva-retro.com/) | Retro console emulator | Custom | Alva team |
+| [YAMS Analyzer](https://yams.zhuwenq.cc/en/analyzer/) | Media file and live stream inspector ([v0.1.0-alpha.3](https://github.com/Leonezz/media-server/releases/tag/v0.1.0-alpha.3), [MIT](https://github.com/Leonezz/media-server/blob/v0.1.0-alpha.3/Cargo.toml#L60)) | GPUI via gpui-kit | Leonezz and contributors |
 
 ---
 
