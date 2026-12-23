@@ -347,6 +347,7 @@ Publicly documented desktop/client applications shipping to end users.
 | [Pop!_OS COSMIC](https://system76.com/cosmic) | Desktop environment | libcosmic (iced fork) | System76 |
 | [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) (components) | 3D printing slicer | Rust in C++ app | Prusa Research |
 | [Alva](https://alva-retro.com/) | Retro console emulator | Custom | Alva team |
+| [LeanFPS](https://leanfps.com/) | Game frame-time monitor for Windows (v0.5.0, MIT) | egui + eframe | [Jamailar](https://github.com/Jamailar/leanfps) |
 
 ---
 
